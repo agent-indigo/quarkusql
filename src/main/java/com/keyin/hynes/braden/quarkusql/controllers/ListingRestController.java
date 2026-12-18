@@ -16,7 +16,7 @@ import jakarta.ws.rs.Produces;
 import jakarta.ws.rs.core.MediaType;
 @Path("/listings")
 @Produces(MediaType.APPLICATION_JSON)
-public final class ListingRestController implements RestCrud<Listing, UUID> {
+public final class ListingRestController implements RestCrud<Listing> {
   @Inject
   private final ListingRepository listingRepository = new ListingRepository();
   private Listing target;

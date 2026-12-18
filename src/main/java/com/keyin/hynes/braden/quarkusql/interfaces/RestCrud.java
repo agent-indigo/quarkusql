@@ -1,12 +1,13 @@
 package com.keyin.hynes.braden.quarkusql.interfaces;
 import java.util.List;
-public interface RestCrud<Entity, Id> {
+import java.util.UUID;
+public interface RestCrud<Entity> {
   List<Entity> getAll();
-  Entity getOne(final Id id);
+  Entity getOne(final UUID id);
   Entity add(final Entity entity);
   Entity edit(
-    final Id id,
+    final UUID id,
     final Entity changes
   );
-  Boolean delete(final Id id);
+  Boolean delete(final UUID id);
 }

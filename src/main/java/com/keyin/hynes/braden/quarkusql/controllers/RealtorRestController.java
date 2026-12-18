@@ -16,7 +16,7 @@ import jakarta.ws.rs.Produces;
 import jakarta.ws.rs.core.MediaType;
 @Path("/realtors")
 @Produces(MediaType.APPLICATION_JSON)
-public final class RealtorRestController implements RestCrud<Realtor, UUID> {
+public final class RealtorRestController implements RestCrud<Realtor> {
   @Inject
   private final RealtorRepository realtorRepository = new RealtorRepository();
   private Realtor target;
