@@ -6,6 +6,7 @@ import com.keyin.hynes.braden.quarkusql.interfaces.RestCrud;
 import com.keyin.hynes.braden.quarkusql.repositories.RealtorRepository;
 import jakarta.inject.Inject;
 import jakarta.transaction.Transactional;
+import jakarta.ws.rs.Consumes
 import jakarta.ws.rs.DELETE;
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.PATCH;
@@ -14,6 +15,7 @@ import jakarta.ws.rs.Path;
 import jakarta.ws.rs.PathParam;
 import jakarta.ws.rs.Produces;
 import jakarta.ws.rs.core.MediaType;
+@Consumes(MediaType.APPLICATION_JSON)
 @Path("/realtors")
 @Produces(MediaType.APPLICATION_JSON)
 public final class RealtorRestController implements RestCrud<Realtor> {
